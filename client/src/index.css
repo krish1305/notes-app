@@ -19,22 +19,49 @@
   color: #e5e7eb;
 }
 
+/* =========================
+   DARK MODE INPUTS
+========================= */
+
 .dark-mode input,
 .dark-mode textarea {
   background: #0f172a;
-  border-color: #475569;
+  border: 1px solid #475569;
   color: #f8fafc;
 }
 
+/* Placeholder */
 .dark-mode input::placeholder,
 .dark-mode textarea::placeholder {
   color: #94a3b8;
 }
 
+/* Input Focus */
+.dark-mode input:focus,
+.dark-mode textarea:focus {
+  background: #0f172a !important;
+  color: #ffffff !important;
+  border-color: #3b82f6 !important;
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.15);
+}
+
+/* Search Box */
 .dark-mode .search-input {
   background: #1e293b;
-  border-color: #475569;
+  border: 1px solid #475569;
   color: #f8fafc;
+}
+
+.dark-mode .search-input::placeholder {
+  color: #94a3b8;
+}
+
+.dark-mode .search-input:focus {
+  background: #1e293b !important;
+  color: #ffffff !important;
+  border-color: #3b82f6 !important;
+  outline: none;
 }
 
 .dark-mode .note-card p {
@@ -80,7 +107,8 @@
     align-items: flex-start;
   }
 }
-* {
+
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
