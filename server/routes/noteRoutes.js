@@ -9,12 +9,15 @@ const {
   deleteNote,
 } = require("../controllers/noteController");
 
-router.post("/", createNote);
+const protect = require("../middleware/authMiddleware");
 
-router.get("/", getNotes);
+// All note routes require login
+router.post("/", protect, createNote);
 
-router.put("/:id", updateNote);
+router.get("/", protect, getNotes);
 
-router.delete("/:id", deleteNote);
+router.put("/:id", protect, updateNote);
+
+router.delete("/:id", protect, deleteNote);
 
 module.exports = router;
